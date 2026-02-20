@@ -1,2 +1,1 @@
-Download zip
-Rename the extracted file to "kbUIPingSounds"
+Download zip & rename the extracted file to "kbUIPingSounds"
